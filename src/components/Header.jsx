@@ -14,21 +14,24 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-[#F7F3E8] shadow-sm">
-        {/* announcement bar */}
+      {/* announcement bar */}
       <div className="bg-[#0F4D4A] uppercase px-4 py-2 text-center text-xs tracking-[2px] text-white">
         rooted in india. woven for the world.
       </div>
 
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 lg:py-2 lg:px-8">
         <a href="#home" className="flex items-center ">
-          <img src="/images/istwa-logo.png" className="w-[120px] h-[40px] lg:w-[140px] lg:h-[60px]" />
+          <img
+            src="/images/istwa-logo.png"
+            className="w-[120px] h-[40px] lg:w-[140px] lg:h-[60px]"
+          />
         </a>
         <div className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-xs font-semibold uppercase tracking-wider text-[#4A3528] transition-colors hover:text-[#7A1F2B] text-decoration-none"
+              className="relative text-sm font-semibold uppercase tracking-wider text-[#4A3528] no-underline transition-colors duration-300 hover:text-[#7A1F2B] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#7A1F2B] after:transition-transform after:duration-300 hover:after:scale-x-100"
             >
               {link.name}
             </a>
@@ -37,9 +40,9 @@ export default function Header() {
         <a
           href={`https://wa.me/918431538785`}
           target="_blank"
-          className="hidden items-center gap-2 bg-[#7A1F2B] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#0F4D4A] md:flex text-decoration-none"
+          className="hidden items-center gap-2 bg-[#7A1F2B] rounded-full px-3 py-2 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#0F4D4A] md:flex"
         >
-          <MessageCircle size={16} />
+          <MessageCircle size={18} />
           Enquire Now
         </a>
 
@@ -55,8 +58,8 @@ export default function Header() {
 
       {/* Mobile Navigation */}
       {menuOpen && (
-        <div className="border-t border-[#D4A143]/30 bg-[#F7F3E8] px-5 py-5 md:hidden">
-          <div className="flex flex-col gap-5">
+        <div className="border-t border-[#D4A143]/30 bg-[#F7F3E8] px-5 py-4 md:hidden">
+          <div className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <a
                 key={link.name}
@@ -72,7 +75,7 @@ export default function Header() {
               href={`https://wa.me/918431538785`}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 bg-[#7A1F2B] px-5 py-3 text-sm text-white"
+              className="flex items-center justify-center gap-2 bg-[#7A1F2B] rounded-full px-2 py-2 text-md text-white"
             >
               <MessageCircle size={17} />
               Enquire on WhatsApp

@@ -1,14 +1,14 @@
 import { useState } from 'react'
 import './App.css'
 import Header from './components/Header'
-import CarouselFadeExample from './components/CarouselFadeExample'
+import HeroSection from './components/HeroSection'
 
 function App() {
 
   return (
     <>
      <Header/>
-     <CarouselFadeExample/>
+     <HeroSection/>
     </>
   )
 }
