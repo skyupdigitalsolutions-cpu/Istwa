@@ -19,7 +19,7 @@ export default function Header() {
         rooted in india. woven for the world.
       </div>
 
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 lg:py-2 lg:px-8">
+      <nav className="mx-auto flex max-w-8xl items-center justify-between px-[20px] py-2 lg:py-2 lg:px-[80px]">
         <a href="#home" className="flex items-center ">
           <img
             src="/images/istwa-logo.png"
