@@ -45,7 +45,7 @@ export default function ShopByCategory() {
               duration: 0.5,
               delay: 0.4,
             }}
-            className="font-dancing text-4xl md:text-6xl lg:text-[72px] text-[#0f4d4a]"
+            className="font-lavishly text-4xl md:text-6xl lg:text-[72px] text-[#0f4d4a]"
           >
             Shop by Category
           </motion.h2>
@@ -57,7 +57,7 @@ export default function ShopByCategory() {
               duration: 0.8,
               delay: 0.4,
             }}
-            className="mt-3 font-serif text-base md:text-2xl text-[#74635a]"
+            className="mt-4 font-dancing text-base md:text-2xl text-[#74635a]"
           >
             Explore our timeless collections, crafted for every occasion.
           </motion.p>
@@ -72,12 +72,12 @@ export default function ShopByCategory() {
               className="w-full h-[280px] object-cover"
             />
             <div className="bg-[#fbf2e8] text-center py-3">
-              <h3 className="font-serif text-2xl text-[#542326]">
+              <h3 className="font-dancing text-2xl text-[#542326]">
                 Silk Sarees
               </h3>
               <a
                 href="#"
-                className="inline-block mt-2 font-serif text-lg text-[#542326]"
+                className="inline-block mt-2 font-dancing text-lg text-[#542326]"
               >
                 <span className="flex items-center gap-2">
                   Shop Now <ArrowRight className="w-4 h-4" />
@@ -89,16 +89,16 @@ export default function ShopByCategory() {
           {/* Card 2 */}
           <div className="flex-none w-[260px] lg:flex-1 overflow-hidden rounded-2xl border border-[#e9dfd1]">
             <img
-              src="/images/silk.jpeg"
+              src="/images/banarasi_saree.png"
               className="w-full h-[280px] object-cover"
             />
             <div className="bg-[#fbf2e8] text-center py-3">
-              <h3 className="font-serif text-2xl text-[#542326]">
+              <h3 className="font-dancing text-2xl text-[#542326]">
                 Banarasi Sarees
               </h3>
               <a
                 href="#"
-                className="inline-block mt-2 font-serif text-lg text-[#542326]"
+                className="inline-block mt-2 font-dancing text-lg text-[#542326]"
               >
                 <span className="flex items-center gap-2">
                   Shop Now <ArrowRight className="w-4 h-4" />
@@ -110,16 +110,16 @@ export default function ShopByCategory() {
           {/* Card 3 */}
           <div className="flex-none w-[260px] lg:flex-1 overflow-hidden rounded-2xl border border-[#e9dfd1]">
             <img
-              src="/images/silk.jpeg"
+              src="/images/kanjivaram_saree.png"
               className="w-full h-[280px] object-cover"
             />
             <div className="bg-[#fbf2e8] text-center py-3">
-              <h3 className="font-serif text-2xl text-[#542326]">
+              <h3 className="font-dancing text-2xl text-[#542326]">
                 Kanjivaram Sarees
               </h3>
               <a
                 href="#"
-                className="inline-block mt-2 font-serif text-lg text-[#542326]"
+                className="inline-block mt-2 font-dancing text-lg text-[#542326]"
               >
                 <span className="flex items-center gap-2">
                   Shop Now <ArrowRight className="w-4 h-4" />
@@ -131,16 +131,16 @@ export default function ShopByCategory() {
           {/* Card 4 */}
           <div className="flex-none w-[260px] lg:flex-1 overflow-hidden rounded-2xl border border-[#e9dfd1]">
             <img
-              src="/images/silk.jpeg"
+              src="/images/cotton_saree.png"
               className="w-full h-[280px] object-cover"
             />
             <div className="bg-[#fbf2e8] text-center py-3">
-              <h3 className="font-serif text-2xl text-[#542326]">
+              <h3 className="font-dancing text-2xl text-[#542326]">
                 Cotton Sarees
               </h3>
               <a
                 href="#"
-                className="inline-block mt-2 font-serif text-lg text-[#542326]"
+                className="inline-block mt-2 font-dancing text-lg text-[#542326]"
               >
                 <span className="flex items-center gap-2">
                   Shop Now <ArrowRight className="w-4 h-4" />
@@ -152,18 +152,18 @@ export default function ShopByCategory() {
           {/* Card 5 */}
           <div className="flex-none w-[260px] lg:flex-1 overflow-hidden rounded-2xl border border-[#e9dfd1]">
             <img
-              src="/images/silk.jpeg"
+              src="/images/designer_saree.png"
               className="w-full h-[280px] object-cover"
             />
             <div className="bg-[#fbf2e8] text-center py-3">
-              <h3 className="font-serif text-2xl text-[#542326]">
+              <h3 className="font-dancing text-2xl text-[#542326]">
                 Designer Sarees
               </h3>
               <a
                 href="#"
-                className="inline-block mt-2 font-serif text-lg text-[#542326]"
+                className="inline-block mt-2 font-dancing text-lg text-[#542326]"
               >
-                <span className="flex items-center gap-2">
+                <span className="flex items-center  gap-2">
                   Shop Now <ArrowRight className="w-4 h-4" />
                 </span>
               </a>

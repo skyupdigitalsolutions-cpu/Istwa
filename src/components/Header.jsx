@@ -31,7 +31,7 @@ export default function Header() {
             <a
               key={link.name}
               href={link.href}
-              className="relative text-sm font-semibold uppercase tracking-wider text-[#4A3528] no-underline transition-colors duration-300 hover:text-[#7A1F2B] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#7A1F2B] after:transition-transform after:duration-300 hover:after:scale-x-100"
+              className="relative text-sm  font-semibold uppercase tracking-wider text-[#4A3528] no-underline transition-colors duration-300 hover:text-[#7A1F2B] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#7A1F2B] after:transition-transform after:duration-300 hover:after:scale-x-100"
             >
               {link.name}
             </a>

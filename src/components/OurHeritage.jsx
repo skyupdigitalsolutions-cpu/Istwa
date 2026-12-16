@@ -59,15 +59,15 @@ export default function OurHeritage() {
           ></motion.div>
         </div>
 
-        <h2 className="font-dancing text-[#591D20] text-4xl lg:text-6xl">
+        <h2 className="font-lavishly text-[#591D20] text-4xl lg:text-6xl">
           Our Heritage
         </h2>
 
-        <h3 className="font-serif text-2xl lg:text-4xl mt-4">
+        <h3 className="font-dancing text-2xl lg:text-4xl mt-4">
           The Story Behind Every Weave
         </h3>
 
-        <p className="mt-6 font-dancing text-base lg:text-lg text-[#66554B] text-justify">
+        <p className="mt-6 font-serif text-base lg:text-lg text-[#66554B] text-justify">
           At ISTWA, every saree is more than just a piece of fabric; it is a
           reflection of India's rich cultural heritage, timeless traditions, and
           exceptional craftsmanship. Inspired by the beauty of Indian handlooms
