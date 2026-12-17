@@ -6,13 +6,14 @@ import ShopByCategory from "./components/ShopByCategory";
 import OurHeritage from "./components/OurHeritage";
 import DepthCarousel from "./components/DepthCarousel";
 import { motion } from "framer-motion";
+import PromiseSection from "./components/PromiseSection";
 
 const items = [
-  { image: "https://picsum.photos/seed/a/800/1000", alt: "One" },
-  { image: "https://picsum.photos/seed/b/800/1000", alt: "Two" },
-  { image: "https://picsum.photos/seed/c/800/1000", alt: "Three" },
-  { image: "https://picsum.photos/seed/d/800/1000", alt: "Four" },
-  { image: "https://picsum.photos/seed/e/800/1000", alt: "Five" },
+  { image: "/images/banarasi_saree.png", alt: "One" },
+  { image: "/images/cotton_saree.png", alt: "Two" },
+  { image: "/images/kanjivaram_saree.png", alt: "Three" },
+  { image: "/images/designer_saree.png", alt: "Four" },
+  { image: "/images/silk.jpeg", alt: "Five" },
 ];
 
 function App() {
@@ -22,8 +23,10 @@ function App() {
       <HeroSection />
       <ShopByCategory />
       <OurHeritage />
-
-      <div style={{ height: "500px", position: "relative" }} className="my-20 flex flex-col justify-center items-center">
+      <div
+        style={{ height: "600px", position: "relative" }}
+        className="my-20 flex flex-col justify-center items-center"
+      >
         <div className="flex items-center gap-3 w-full max-w-[860px] ">
           <motion.div
             initial={{ opacity: 0, x: -100 }}
@@ -68,8 +71,8 @@ function App() {
         <DepthCarousel
           items={items}
           depth={220}
-          spread={90}
-          tilt={22}
+          spread={200}
+          tilt={15}
           tiltDirection="right"
           perspective={1400}
           visibleCards={4}
@@ -86,9 +89,9 @@ function App() {
           autoplayDelay={3200}
           showControls
           showIndicators
-          className="mt-5"
         />
       </div>
+      <PromiseSection/>
     </>
   );
 }
