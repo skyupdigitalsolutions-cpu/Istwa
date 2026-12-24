@@ -31,13 +31,13 @@ export default function Footer() {
           India since 2010.
         </span>
         <div className="flex gap-2 mt-3 items-center">
-          <a href="https://www.facebook.com/profile.php?id=61585877764871#" target="_blank">
+          <a href="https://www.facebook.com/profile.php?id=61597882972892" target="_blank">
             <img src="/images/facebook.png" className="w-8 h-8" />
           </a>
           <a href="https://www.instagram.com/istwa.sarees/" target="_blank">
             <img src="/images/instagram.png" className="w-9 h-9" />
           </a>
-          <a href="https://www.facebook.com/profile.php?id=61585877764871#" target="_blank">
+          <a href="https://www.youtube.com/@IstwaSarees" target="_blank">
             <img src="/images/youtube.png" className="w-8 h-8" />
           </a>
         </div>
