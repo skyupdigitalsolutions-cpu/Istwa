@@ -61,7 +61,7 @@ export default function Header() {
           </a>
 
           <a
-            href="https://wa.me/918431538785"
+            href="https://wa.me/919972922218"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-[#7A1F2B] px-4 py-2 font-averia text-sm uppercase tracking-wider text-white transition-colors hover:bg-[#0F4D4A] md:flex"
@@ -107,7 +107,7 @@ export default function Header() {
 
             {/* WhatsApp enquiry button for small screens */}
             <a
-              href="https://wa.me/918431538785"
+              href="https://wa.me/919972922218"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 rounded-full bg-[#7A1F2B] px-4 py-2 font-averia text-sm text-white transition-colors hover:bg-[#0F4D4A] md:hidden"
