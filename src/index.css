@@ -17,6 +17,12 @@ body {
   color: #000000;
 }
 
+/* Slide-in animations start 100px off-screen; clip them so they can't widen the page.
+   "clip" (not "hidden") keeps position: sticky working. */
+#root {
+  overflow-x: clip;
+}
+
 a {
   text-decoration: none;
   color: inherit;

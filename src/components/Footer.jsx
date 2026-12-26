@@ -18,7 +18,7 @@ export default function Footer() {
           duration: 0.6,
           delay: 0.4,
         }}
-        className="flex flex-col w-[350px]"
+        className="flex flex-col w-full min-w-0 max-w-[350px]"
       >
         <span className="uppercase font-serif text-2xl font-regular">
           istwa
@@ -76,7 +76,7 @@ export default function Footer() {
           <dd className="py-2 text-gray-300">Login / Register</dd>
         </dl>
       </motion.div>
-      <motion.div className="font-averia"
+      <motion.div className="font-averia min-w-0"
         initial={{ opacity: 0, y: 70 }}
         whileInView={{ opacity: 1, scale: 1, y: 0 }}
         transition={{
@@ -88,10 +88,10 @@ export default function Footer() {
         <p className="text-sm text-gray-300 mt-3">
           Get exclusive offers and new collection alerts in your inbox.
         </p>
-        <div className="flex gap-2 justify-center items-center mt-3">
+        <div className="flex flex-wrap gap-2 items-center mt-3">
           <input
             type="text"
-            className="border-2 border-gray-400 py-2 px-2 w-[180px]"
+            className="border-2 border-gray-400 py-2 px-2 flex-1 basis-[130px] min-w-0 max-w-[180px]"
             placeholder="Your email"
           />
 
