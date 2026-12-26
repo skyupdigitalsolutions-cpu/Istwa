@@ -73,7 +73,7 @@ export default function Footer() {
           <dd className="py-2 text-gray-300">My Profile</dd>
           <dd className="text-gray-300">Wishlist</dd>
           <dd className="py-2 text-gray-300">Shopping Cart</dd>
-          <dd className="py-2 text-gray-300">Login / Register</dd>
+          {/* <dd className="py-2 text-gray-300">Login / Register</dd> */}
         </dl>
       </motion.div>
       <motion.div className="font-averia min-w-0"
