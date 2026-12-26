@@ -83,8 +83,20 @@ export default function ContactForm() {
                 aria-label="Instagram"
                 className={`bi bi-instagram ${social}`}
               />
-              <span className={`bi bi-facebook ${social}`} />
-              <span className={`bi bi-youtube ${social}`} />
+              <a
+                href="https://www.facebook.com/profile.php?id=61597882972892"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className={`bi bi-facebook ${social}`}
+              />
+              <a
+                href="https://www.youtube.com/@IstwaSarees"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className={`bi bi-youtube ${social}`}
+              />
             </motion.div>
           </div>
         </div>
